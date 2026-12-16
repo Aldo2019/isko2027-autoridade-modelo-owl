@@ -1,6 +1,6 @@
 # Material Suplementar — Validação Formal em OWL 2 DL (ISKO Brasil 2027)
 
-Este repositório disponibiliza os artefatos suplementares de verificação formal em **OWL 2 DL** referentes ao artigo *"Da autoridade do texto à autoridade do modelo: organização do conhecimento, mediação e re-mistificação na era da inteligência artificial generativa"* (Congresso **ISKO Brasil 2027**).
+Este repositório disponibiliza os artefatos suplementares de verificação formal em **OWL 2 DL** referentes ao artigo *"Da autoridade do texto à autoridade do modelo: organização do conhecimento e re-mistificação na era da inteligência artificial generativa"* (Congresso **ISKO Brasil 2027**).
 
 *(Nota: texto redigido sem identificação explícita de autoria para compatibilidade com avaliação duplo-cega.)*
 
